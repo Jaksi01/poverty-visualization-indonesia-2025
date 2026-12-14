@@ -4,7 +4,7 @@ A view-only 2D dashboard and an immersive companion for comparing poverty across
 
 ## Project status
 
-This repository is an initial project scaffold. The BPS source files have not yet been added, so charts and numerical findings are placeholders until the data is supplied and checked.
+This repository is an initial project scaffold. The cleaned BPS data is in `data/poverty_2025.csv`; the original source text, charts, and immersive scene are still pending.
 
 ## Reader
 
@@ -31,23 +31,19 @@ See [design brief](design/INITIAL_DESIGN.md) for the proposed 2D and immersive l
 
 ## Data and measures
 
-Source: Statistics Indonesia (BPS), *Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2025*. The supplied project brief says the table was updated 5 February 2026. Province comparisons exclude the Indonesia total.
+Source: Statistics Indonesia (BPS), *Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2025*. The supplied project brief says the table was updated 5 February 2026.
 
 - Poverty line: rupiah per capita per month.
 - Number of people living in poverty: thousand people.
 - Poverty rate: percent.
 - Change: September 2025 minus March 2025; rate changes are percentage points.
 
-Data files are pending. See [data README](data/README.md).
+Province comparisons exclude the Indonesia total. See [data notes](data/README.md) for file details and validation.
 
 ## Status and next steps
 
-1. Add the BPS raw text and cleaned CSV.
-2. Validate province coverage, units, and calculated changes.
+1. Add the original BPS source table text.
+2. Validate province coverage, units, and derived changes during data preparation.
 3. Render the four 2D views and check readability at 1920 x 1080 and in grayscale.
 4. Build the immersive layout and capture required evidence.
 5. Complete the design report and submission details.
-
-## Repository note
-
-The course specification describes a private group repository provisioned through GitHub Classroom. Use the Classroom-provided repository and group number when connecting this scaffold to the course submission.
